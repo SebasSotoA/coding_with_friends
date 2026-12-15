@@ -1,6 +1,6 @@
 # 🧩 Issues cerrados recientemente
 
-> _Última actualización: **7 de diciembre de 2026 a las 05:27 p. m.**_
+> _Última actualización: **15 de diciembre de 2026 a las 01:03 a. m.**_
 
 ---
 
